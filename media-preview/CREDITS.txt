@@ -1,0 +1,27 @@
+Photo credits
+
+Residential by Zenpukuji River in Horinouchi, Suginami, Tokyo, Japan, 2024 May
+  Author: Simo Räsänen (Ximonic)
+  License: CC BY-SA 4.0 https://creativecommons.org/licenses/by-sa/4.0/
+  Source: https://commons.wikimedia.org/wiki/File:Residential_by_Zenpukuji_River_in_Horinouchi,_Suginami,_Tokyo,_Japan,_2024_May.jpg
+  Changes: cropped
+
+坂道の住宅街 住宅街の坂道
+  Author: ume-y
+  License: CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+  Source: https://commons.wikimedia.org/wiki/File:%E5%9D%82%E9%81%93%E3%81%AE%E4%BD%8F%E5%AE%85%E8%A1%97_%E4%BD%8F%E5%AE%85%E8%A1%97%E3%81%AE%E5%9D%82%E9%81%93_(55044306672).jpg
+  Changes: cropped, partly blurred
+
+Huis te 10 Minato 2-chōme in Chūō-ku, Tokio, -21 april 2010 13：16
+  Author: shuets udono
+  License: CC BY-SA 2.0 https://creativecommons.org/licenses/by-sa/2.0/
+  Source: https://commons.wikimedia.org/wiki/File:Huis_te_10_Minato_2-ch%C5%8Dme_in_Ch%C5%AB%C5%8D-ku,_Tokio,_-21_april_2010_13%EF%BC%9A16.jpg
+  Changes: cropped, partly blurred
+
+Tokyo PA011445
+  Author: Yosomono
+  License: CC BY 2.0 https://creativecommons.org/licenses/by/2.0/
+  Source: https://commons.wikimedia.org/wiki/File:Tokyo_PA011445_(6224673783).jpg
+  Changes: cropped
+
+Heading font: Noto Serif JP (SIL Open Font License 1.1). See assets/fonts/OFL-NotoSerifJP.txt
