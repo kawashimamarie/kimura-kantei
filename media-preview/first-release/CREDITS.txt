@@ -10,31 +10,31 @@ Pin-conect
   Author: メルビル
   License: CC BY 3.0 https://creativecommons.org/licenses/by/3.0/
   Source: https://commons.wikimedia.org/wiki/File:Pin-conect.jpg
-  Changes: cropped, partly blurred
+  Changes: cropped, brightness/color adjusted
 
 ワンドア・ツーロック (16069852702)
   Author: halfrain
   License: CC BY-SA 2.0 https://creativecommons.org/licenses/by-sa/2.0/
   Source: https://commons.wikimedia.org/wiki/File:%E3%83%AF%E3%83%B3%E3%83%89%E3%82%A2%E3%83%BB%E3%83%84%E3%83%BC%E3%83%AD%E3%83%83%E3%82%AF_(16069852702).jpg
-  Changes: cropped, partly blurred
+  Changes: cropped, brightness/color adjusted
 
 Ishitani residence23 1920
   Author: 663highland
   License: CC BY 2.5 https://creativecommons.org/licenses/by/2.5/
   Source: https://commons.wikimedia.org/wiki/File:Ishitani_residence23_1920.jpg
-  Changes: cropped, partly blurred
+  Changes: cropped, brightness/color adjusted
 
 City Museum Ono Hyogo04n4272
   Author: 663highland
   License: CC BY 2.5 https://creativecommons.org/licenses/by/2.5/
   Source: https://commons.wikimedia.org/wiki/File:City_Museum_Ono_Hyogo04n4272.jpg
-  Changes: cropped, partly blurred
+  Changes: cropped, brightness/color adjusted
 
 建設中住宅地 - panoramio (6)
   Author: 珈琲牛乳
   License: CC BY 3.0 https://creativecommons.org/licenses/by/3.0/
   Source: https://commons.wikimedia.org/wiki/File:%E5%BB%BA%E8%A8%AD%E4%B8%AD%E4%BD%8F%E5%AE%85%E5%9C%B0_-_panoramio_(6).jpg
-  Changes: cropped, partly blurred
+  Changes: cropped, brightness/color adjusted
 
 Huis te 10 Minato 2-chōme in Chūō-ku, Tokio, -21 april 2010 13：16
   Author: shuets udono
@@ -46,6 +46,6 @@ Tokyo PA011445
   Author: Yosomono
   License: CC BY 2.0 https://creativecommons.org/licenses/by/2.0/
   Source: https://commons.wikimedia.org/wiki/File:Tokyo_PA011445_(6224673783).jpg
-  Changes: cropped, partly blurred
+  Changes: cropped, brightness/color adjusted
 
 Heading font: Noto Serif JP (SIL Open Font License 1.1). See assets/fonts/OFL-NotoSerifJP.txt
